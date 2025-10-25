@@ -1,6 +1,6 @@
 🛡️ Trustworthy and Reliable Deep Learning
 
-A Django-based Cyber Attack Detection & Service Management System
+A Cyber Attack Detection & Service Management System
 
 This project is a web-based platform built using Django that enables remote users to submit activity data and receive predictions about potential cyber attack types using machine learning models. Service providers can manage users, train/update models, analyze datasets, and monitor detection reports in real-time.
 
